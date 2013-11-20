@@ -1,3 +1,5 @@
+**[Documentation](https://github.com/altoxml/documentation/wiki/documentation)** 
+
 ALTO was created for usage with METS. While using METS to wrap ALTO instances is not a requirement, most implementers have chosen to utilize ALTO inside of a METS wrapper. In order to do so, references can be made within the METS \<area\> element that is used within the METS \<structMap\>.
 
 `<area BETYPE="IDREF" FILEID="ALTO0001" BEGIN="P1_TB00023">`
