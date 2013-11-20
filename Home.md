@@ -6,7 +6,7 @@ Latest official schema v2.0:
 * Primary [http://www.loc.gov/standards/alto/alto-v2.0.xsd](http://www.loc.gov/standards/alto/alto-v2.0.xsd)
 * Alternate [https://raw.github.com/altoxml/schema/master/alto-v2.0.xsd](https://raw.github.com/altoxml/schema/master/alto-v2.0.xsd)
 
-**[Documentation](https://github.com/altoxml/documentation/wiki/documentation)** - Technical documentation, guidance and best practises  
+**[Technical Documentation](https://github.com/altoxml/documentation/wiki/documentation)** - Technical documentation, guidance and best practises  
 
 **[Reference samples](https://github.com/altoxml/reference_samples)** - ALTO XML files with corresponding image files.
 
