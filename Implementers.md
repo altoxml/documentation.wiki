@@ -1,5 +1,3 @@
-**[Documentation](https://github.com/altoxml/documentation/wiki/Home)** 
-
 List of institutions and projects using ALTO XML in digitisation.
 ###Institutions 
 **[Library of Congress](http://www.loc.gov/), USA**  
