@@ -2,14 +2,16 @@
 
 is an XML Schema that details technical metadata for describing the layout and content of physical text resources, such as pages of a book or a newspaper. It most commonly serves as an extension schema used with the [Metadata Encoding and Transmission Schema (METS) Schema](http://www.loc.gov/standards/mets/). However, ALTO instances can also exist as a standalone document used independently of METS. 
 
-Latest official schema v2.0:
+Latest official schema Version 2.1 
+* Primary [http://www.loc.gov/standards/alto/v2/alto-2-1.xsd](http://www.loc.gov/standards/alto/v2/alto-2-1.xsd)
+* Alternate [https://raw2.github.com/altoxml/schema/master/v2/alto-2-1.xsd](https://raw2.github.com/altoxml/schema/master/v2/alto-2-1.xsd)
+* [Summary of Changes for v2.1] (https://github.com/altoxml/documentation/wiki/v2.1-Changes) 
+
+Previous schema v2.0:
 * Primary [http://www.loc.gov/standards/alto/alto-v2.0.xsd](http://www.loc.gov/standards/alto/alto-v2.0.xsd)
 * Alternate [https://raw.github.com/altoxml/schema/master/alto-v2.0.xsd](https://raw.github.com/altoxml/schema/master/alto-v2.0.xsd)
 
-Version 2.1 Draft
-* Primary [http://www.loc.gov/standards/alto/v2/alto-2-1-draft.xsd](http://www.loc.gov/standards/alto/v2/alto-2-1-draft.xsd)
-* Alternate [https://raw2.github.com/altoxml/schema/master/v2/alto-2-1-draft.xsd](https://raw2.github.com/altoxml/schema/master/v2/alto-2-1-draft.xsd)
-* [Summary of Changes for v2.1] (https://github.com/altoxml/documentation/wiki/v2.1-Draft) 
+
 
 **[Technical Documentation](https://github.com/altoxml/documentation/wiki/documentation)** - Technical documentation, guidance and best practises  
 
