@@ -16,3 +16,9 @@
      Experiments with cleanup of dirty ALTO OCR files using anagram hashing.
 * https://github.com/ironymark/AbbyyToAlto  
      This is a simple Converter written in PHP5 to convert Abbyy FineReader XML into the ALTO XML document format.
+* https://github.com/KBNLresearch/alto-editor   
+Browser based post-correction tool for Alto XML files, version 1
+* https://github.com/renevanderark/altoedit-2.0   
+Browser based post-correction tool for Alto XML files, version 2
+* https://github.com/cneud/alto-tools   
+Collection of some simple Python scripts for processing ALTO files.
