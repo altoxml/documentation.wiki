@@ -21,4 +21,8 @@ Browser based post-correction tool for Alto XML files, version 1
 * https://github.com/renevanderark/altoedit-2.0   
 Browser based post-correction tool for Alto XML files, version 2
 * https://github.com/cneud/alto-tools   
-Collection of some simple Python scripts for processing ALTO files.
+Python script for various operations on ALTO files
+* https://github.com/EuropeanaNewspapers/europeananp-ner    
+Named Entity Recognition based on Stanford Named Entity Recognizer with support for ALTO files
+* http://dfg-viewer.de/en/regarding-the-project/    
+Browser web service for displaying digital representations from decentralised library repositories
