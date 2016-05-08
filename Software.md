@@ -26,3 +26,5 @@ Python script for various operations on ALTO files
 Named Entity Recognition based on Stanford Named Entity Recognizer with support for ALTO
 * http://dfg-viewer.de/en/regarding-the-project/    
 Browser web service for displaying digital representations from decentralized library repositories
+* https://github.com/UB-Mannheim/ocr-transform
+Convert between Tesseract hOCR and ALTO XML 2.0/2.1 using XSL stylesheets
