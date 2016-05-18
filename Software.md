@@ -8,6 +8,7 @@
 
 
 ### Other tools
+* [Aletheia](http://www.primaresearch.org/tools/Aletheia) (an advanced document analysis system) as well as other commercial and/or open source [PRImA tools](http://www.primaresearch.org/tools) such as OCR text and layout performance evaluation, viewers, and converters support ALTO as input format.
 * https://github.com/edsu/alto-words  
     This is a simplistic demonstration of how you can calculate the ratio of dictionary words to all words in a METS Alto OCR XML file.
 * https://github.com/tokee/quack  
