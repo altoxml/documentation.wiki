@@ -28,3 +28,5 @@ Named Entity Recognition based on Stanford Named Entity Recognizer with support 
 Browser web service for displaying digital representations from decentralized library repositories
 * https://github.com/UB-Mannheim/ocr-transform  
 Convert between Tesseract hOCR and ALTO XML 2.0/2.1 using XSL stylesheets
+* bnlviewer - METS / ALTO viewer written in Java and Javascript from National Library of Luxembourg  
+https://sourceforge.net/projects/bnlviewer/
