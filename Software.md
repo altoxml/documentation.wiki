@@ -33,3 +33,7 @@ Browser web service for displaying digital representations from decentralized li
 Convert between Tesseract hOCR and ALTO XML 2.0/2.1 using XSL stylesheets
 * https://sourceforge.net/projects/bnlviewer/  
 METS/ALTO viewer written in Java and Javascript from National Library of Luxembourg
+* https://github.com/impactcentre/ocrevalUAtion  
+Evaluation of OCR and a reference text (multiple formats supported, incl. ALTO)
+* https://github.com/INL/OpenConvert  
+OCR/Text format conversion tool, supports ALTO as input format to create TEI, Folia
