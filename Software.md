@@ -5,7 +5,7 @@
 ### Tools presenting ALTO content
 * [OCLC CONTENTdm](http://www.contentdm.org/) makes everything in your digital collections available to everyone, everywhere. No matter the format — local history archives, newspapers, books, maps, slide libraries or audio/video — CONTENTdm can handle the storage, management and delivery of your collections to users across the Web. 
 * [Veridian](http://veridiansoftware.com/) is presentation software that makes it easy to search, view, and interact with digital collections on the Internet. Veridian supports almost any type of content such as books, magazines, journals, newspapers, photographs, maps, and audio/video files and makes them easily accessible to anyone online.
-* [METS/ALTO viewer] https://sourceforge.net/projects/bnlviewer/  
+* [METS/ALTO viewer](https://sourceforge.net/projects/bnlviewer/)
 METS/ALTO viewer written in Java and Javascript from National Library of Luxembourg
 
 
