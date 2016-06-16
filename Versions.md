@@ -27,7 +27,9 @@ Version 2.0 (January 2010)
 * Alternate [https://raw2.github.com/altoxml/schema/master/v2/alto-2-0.xsd](https://raw2.github.com/altoxml/schema/master/v2/alto-2-0.xsd)
 * [Summary of changes] (https://github.com/altoxml/documentation/wiki/v2.0-Changes) 
 
-*** START HOSTING by the Library of Congress ***
+***
+
+*** START HOSTING by the Library of Congress ***  
 Former version were driven and hosted by CCS Content Conversion Specialists, Hamburg, Germany. With the handover of the standard to the LoC the ALTO Board was initialized.
 
 
