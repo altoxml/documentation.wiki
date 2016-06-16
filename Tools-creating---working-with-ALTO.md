@@ -1,4 +1,4 @@
-### Tools crating ALTO
+### Tools creating ALTO
 * [ABBYY FineReader Engine](http://www.abbyy.com/ocr_sdk/) is an OCR SDK that gives developers, integrators and BPOs the tools they require to integrate optical text recognition technologies into their applications. 
 * [CCS docWorks](http://content-conversion.com/?lang=en#docworks-2) is a software program used by the most renowned libraries, publishing houses, and companies worldwide to digitize and convert their valuable library holdings and archives for easy access, searchability, and long-term preservation.
 
