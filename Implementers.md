@@ -85,3 +85,6 @@ Usage: search & retrieval, highlighting of search terms in the image
 ###Collaborative projects
 **[National Digital Newspaper Project, United States](http://www.loc.gov/ndnp)**  
 User interface: [Chronicling America](http://chroniclingamerica.loc.gov/)
+
+**[Europeana Newspapers Project, Europe](http://www.europeana-newspapers.eu/)**  
+User interface: [The European Library: Historic newspapers](http://www.theeuropeanlibrary.org/tel4/newspapers)
