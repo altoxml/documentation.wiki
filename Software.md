@@ -12,7 +12,7 @@ METS/ALTO viewer written in Java and Javascript from National Library of Luxembo
 * http://dfg-viewer.de/en/regarding-the-project/    
   Browser web service for displaying digital representations from decentralized library repositories
 
-### Different tools working with ALTO
+### Tools working with ALTO
 * [Aletheia](http://www.primaresearch.org/tools/Aletheia) (an advanced document analysis system) as well as other commercial and/or open source [PRImA tools](http://www.primaresearch.org/tools) such as OCR text and layout performance evaluation, viewers, and converters support ALTO as input format.
 * https://github.com/KBNLresearch/alto-editor   
   Browser based post-correction tool for Alto XML files, version 1
@@ -25,7 +25,7 @@ METS/ALTO viewer written in Java and Javascript from National Library of Luxembo
 * https://github.com/impactcentre/ocrevalUAtion  
   Evaluation of OCR and a reference text (multiple formats supported, incl. ALTO)
 
-### Transformations
+### Tools transforming ALTOs or into ALTO
 * https://github.com/UB-Mannheim/ocr-transform  
   Convert between Tesseract hOCR and ALTO XML 2.0/2.1 using XSL stylesheets
 * https://github.com/edsu/alto-words  
