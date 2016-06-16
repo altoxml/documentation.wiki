@@ -28,10 +28,6 @@ METS/ALTO viewer written in Java and Javascript from National Library of Luxembo
 ### Tools transforming ALTOs or into ALTO
 * https://github.com/UB-Mannheim/ocr-transform  
   Convert between Tesseract hOCR and ALTO XML 2.0/2.1 using XSL stylesheets
-* https://github.com/edsu/alto-words  
-  This is a simplistic demonstration of how you can calculate the ratio of dictionary words to all words in a METS Alto OCR xml file
-* https://github.com/tokee/alto-ocr-cleanup  
-  Experiments with cleanup of dirty ALTO OCR files using anagram hashing.
 * https://github.com/ironymark/AbbyyToAlto  
   This is a simple Converter written in PHP5 to convert Abbyy FineReader XML into the ALTO XML document format.
 * https://github.com/Mewel/abbyy-to-alto  
@@ -40,3 +36,7 @@ METS/ALTO viewer written in Java and Javascript from National Library of Luxembo
   OCR/Text format conversion tool, supports ALTO as input format to create TEI, Folia
 
 ### Other tools
+* https://github.com/edsu/alto-words  
+  This is a simplistic demonstration of how you can calculate the ratio of dictionary words to all words in a METS Alto OCR xml file
+* https://github.com/tokee/alto-ocr-cleanup  
+  Experiments with cleanup of dirty ALTO OCR files using anagram hashing.
