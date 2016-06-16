@@ -1,18 +1,28 @@
-### Creation
+### Tools crating ALTO
 * [ABBYY FineReader Engine](http://www.abbyy.com/ocr_sdk/) is an OCR SDK that gives developers, integrators and BPOs the tools they require to integrate optical text recognition technologies into their applications. 
 * [CCS docWorks](http://content-conversion.com/?lang=en#docworks-2) is a software program used by the most renowned libraries, publishing houses, and companies worldwide to digitize and convert their valuable library holdings and archives for easy access, searchability, and long-term preservation.
 
-### Presentation
+### Tools presenting ALTO content
 * [OCLC CONTENTdm](http://www.contentdm.org/) makes everything in your digital collections available to everyone, everywhere. No matter the format — local history archives, newspapers, books, maps, slide libraries or audio/video — CONTENTdm can handle the storage, management and delivery of your collections to users across the Web. 
 * [Veridian](http://veridiansoftware.com/) is presentation software that makes it easy to search, view, and interact with digital collections on the Internet. Veridian supports almost any type of content such as books, magazines, journals, newspapers, photographs, maps, and audio/video files and makes them easily accessible to anyone online.
+* [METS/ALTO viewer] https://sourceforge.net/projects/bnlviewer/  
+METS/ALTO viewer written in Java and Javascript from National Library of Luxembourg
 
+
+### Different tools working with ALTO
+* [Aletheia](http://www.primaresearch.org/tools/Aletheia) (an advanced document analysis system) as well as other commercial and/or open source [PRImA tools](http://www.primaresearch.org/tools) such as OCR text and layout performance evaluation, viewers, and converters support ALTO as input format.
+
+
+### Transformations
+* https://github.com/UB-Mannheim/ocr-transform  
+  Convert between Tesseract hOCR and ALTO XML 2.0/2.1 using XSL stylesheets
+* https://github.com/edsu/alto-words  
+  This is a simplistic demonstration of how you can calculate the ratio of dictionary words to all words in a METS Alto 
 
 ### Other tools
-* [Aletheia](http://www.primaresearch.org/tools/Aletheia) (an advanced document analysis system) as well as other commercial and/or open source [PRImA tools](http://www.primaresearch.org/tools) such as OCR text and layout performance evaluation, viewers, and converters support ALTO as input format.
-* https://github.com/edsu/alto-words  
-    This is a simplistic demonstration of how you can calculate the ratio of dictionary words to all words in a METS Alto OCR XML file.
+OCR XML file.
 * https://github.com/tokee/quack  
-     An enhanced ALTO-viewer for Quality Assurance oriented display of a collections of scans, typically from books or newspapers.
+  An enhanced ALTO-viewer for Quality Assurance oriented display of a collections of scans, typically from books or newspapers.
 * https://github.com/tokee/alto-ocr-cleanup  
      Experiments with cleanup of dirty ALTO OCR files using anagram hashing.
 * https://github.com/ironymark/AbbyyToAlto  
@@ -29,10 +39,7 @@ Python script for various operations on ALTO files
 Named Entity Recognition based on Stanford Named Entity Recognizer with support for ALTO
 * http://dfg-viewer.de/en/regarding-the-project/    
 Browser web service for displaying digital representations from decentralized library repositories
-* https://github.com/UB-Mannheim/ocr-transform  
-Convert between Tesseract hOCR and ALTO XML 2.0/2.1 using XSL stylesheets
-* https://sourceforge.net/projects/bnlviewer/  
-METS/ALTO viewer written in Java and Javascript from National Library of Luxembourg
+
 * https://github.com/impactcentre/ocrevalUAtion  
 Evaluation of OCR and a reference text (multiple formats supported, incl. ALTO)
 * https://github.com/INL/OpenConvert  
