@@ -35,31 +35,31 @@ Former version were driven and hosted by CCS Content Conversion Specialists, Ham
 
 Version 1.4 (December 2004)
 * Primary [http://schema.ccs-gmbh.com/docworks/alto-1-4.xsd](http://schema.ccs-gmbh.com/docworks/alto-1-4.xsd)
-* Alternate [https://raw2.github.com/altoxml/schema/master/v1/alto-1-4.xsd](https://raw2.github.com/altoxml/schema/master/v1/alto-1-4.xsd)
+* Alternate [https://raw.githubusercontent.com/altoxml/schema/master/v1/alto-1-4.xsd](https://raw.githubusercontent.com/altoxml/schema/master/v1/alto-1-4.xsd)
 * Changes see inline in the schema
 
 
 Version 1.3 (June 2010)
 * Primary [http://schema.ccs-gmbh.com/docworks/alto-1-3.xsd](http://schema.ccs-gmbh.com/docworks/alto-1-3.xsd)
-* Alternate [https://raw2.github.com/altoxml/schema/master/v1/alto-1-3.xsd](https://raw2.github.com/altoxml/schema/master/v1/alto-1-3.xsd)
+* Alternate [https://raw.githubusercontent.com/altoxml/schema/master/v1/alto-1-3.xsd](https://raw.githubusercontent.com/altoxml/schema/master/v1/alto-1-3.xsd)
 * Changes see inline in the schema
 
 
 Version 1.2 (June 2007)
 * Primary [http://schema.ccs-gmbh.com/docworks/alto-1-2.xsd](http://schema.ccs-gmbh.com/docworks/alto-1-2.xsd)
-* Alternate [https://raw2.github.com/altoxml/schema/master/v1/alto-1-2.xsd](https://raw2.github.com/altoxml/schema/master/v1/alto-1-2.xsd)
+* Alternate [https://raw.githubusercontent.com/altoxml/schema/master/v1/alto-1-2.xsd](https://raw.githubusercontent.com/altoxml/schema/master/v1/alto-1-2.xsd)
 * Changes see inline in the schema 
 
 
 Version 1.1 (December 2004)
 * Primary [http://schema.ccs-gmbh.com/docworks/alto-1-1.xsd](http://schema.ccs-gmbh.com/docworks/alto-1-1.xsd)
-* Alternate [https://raw2.github.com/altoxml/schema/master/v1/alto-1-1.xsd](https://raw2.github.com/altoxml/schema/master/v1/alto-1-1.xsd)
+* Alternate [https://raw.githubusercontent.com/altoxml/schema/master/v1/alto-1-1.xsd](https://raw.githubusercontent.com/altoxml/schema/master/v1/alto-1-1.xsd)
 * Changes see inline in the schema 
 
 
 Version 1.0 (June 2004) 
 * Primary [http://schema.ccs-gmbh.com/docworks/alto-1-0.xsd](http://schema.ccs-gmbh.com/docworks/alto-1-0.xsd)
-* Alternate [https://raw2.github.com/altoxml/schema/master/v1/alto-1-0.xsd](https://raw2.github.com/altoxml/schema/master/v1/alto-1-0.xsd)
+* Alternate [https://raw.githubusercontent.com/altoxml/schema/master/v1/alto-1-0.xsd](https://raw.githubusercontent.com/altoxml/schema/master/v1/alto-1-0.xsd)
 * Changes see inline in the schema 
 
 *** Creation of the ALTO Standard by the EU funded METAe project. Finalized / released in June 2004. ***
