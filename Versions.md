@@ -56,4 +56,10 @@ Version 1.1 (December 2004)
 * Alternate [https://raw2.github.com/altoxml/schema/master/v1/alto-1-1.xsd](https://raw2.github.com/altoxml/schema/master/v1/alto-1-1.xsd)
 * Changes see inline in the schema 
 
-*** Creation of the ALTO Standard by the EU funded METAe project. Finalized in June 2004. ***
+
+Version 1.0 (June 2004) 
+* Primary [http://schema.ccs-gmbh.com/docworks/alto-1-0.xsd](http://schema.ccs-gmbh.com/docworks/alto-1-0.xsd)
+* Alternate [https://raw2.github.com/altoxml/schema/master/v1/alto-1-0.xsd](https://raw2.github.com/altoxml/schema/master/v1/alto-1-0.xsd)
+* Changes see inline in the schema 
+
+*** Creation of the ALTO Standard by the EU funded METAe project. Finalized / released in June 2004. ***
