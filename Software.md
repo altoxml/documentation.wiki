@@ -35,7 +35,8 @@ METS/ALTO viewer written in Java and Javascript from National Library of Luxembo
 * https://github.com/INL/OpenConvert  
   OCR/Text format conversion tool, supports ALTO as input format to create TEI, Folia
 * https://github.com/altomator/ALTO-HTML
-  ALTO to HTML batch converter dealing with the ALTO tags feature (tags were introduced in ALTO v2). Based on XSLT and DOS scripts.
+  
+ALTO to HTML batch converter dealing with the ALTO tags feature (tags were introduced in ALTO v2). Based on XSLT and DOS scripts.
 
 
 ### Other tools
@@ -44,4 +45,5 @@ METS/ALTO viewer written in Java and Javascript from National Library of Luxembo
 * https://github.com/tokee/alto-ocr-cleanup  
   Experiments with cleanup of dirty ALTO OCR files using anagram hashing.
 * https://github.com/altomator/EN-data_mining
-  METS/ALTO data mining tool: Extraction of quantitative metadata from  METS/ALTO newspapers documents. Based on XSLT or Perl scripts. See also http://altomator.github.io/EN-data_mining
+  
+METS/ALTO data mining tool: Extraction of quantitative metadata from  METS/ALTO newspapers documents. Based on XSLT or Perl scripts. See also http://altomator.github.io/EN-data_mining
