@@ -44,4 +44,4 @@ METS/ALTO viewer written in Java and Javascript from National Library of Luxembo
 * https://github.com/tokee/alto-ocr-cleanup  
   Experiments with cleanup of dirty ALTO OCR files using anagram hashing.
 * https://github.com/altomator/EN-data_mining
- METS/ALTO data mining tool: Extraction of quantitative metadata from  METS/ALTO newspapers documents. Based on XSLT or Perl scripts. See also http://altomator.github.io/EN-data_mining
+  METS/ALTO data mining tool: Extraction of quantitative metadata from  METS/ALTO newspapers documents. Based on XSLT or Perl scripts. See also http://altomator.github.io/EN-data_mining
