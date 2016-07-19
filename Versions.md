@@ -18,13 +18,13 @@ Version 3.0 (August 2014)
 
 Version 2.1 (February 2014)
 * Primary [http://www.loc.gov/standards/alto/v2/alto-2-1.xsd](http://www.loc.gov/standards/alto/v2/alto-2-1.xsd)
-* Alternate [https://raw2.github.com/altoxml/schema/master/v2/alto-2-1.xsd](https://raw2.github.com/altoxml/schema/master/v2/alto-2-1.xsd)
+* Alternate [https://raw.github.com/altoxml/schema/master/v2/alto-2-1.xsd](https://raw.github.com/altoxml/schema/master/v2/alto-2-1.xsd)
 * [Summary of changes] (https://github.com/altoxml/documentation/wiki/v2.1-Changes) 
 
 
 Version 2.0 (January 2010)
 * Primary [http://www.loc.gov/standards/alto/v2/alto-2-0.xsd](http://www.loc.gov/standards/alto/v2/alto-2-0.xsd)
-* Alternate [https://raw2.github.com/altoxml/schema/master/v2/alto-2-0.xsd](https://raw2.github.com/altoxml/schema/master/v2/alto-2-0.xsd)
+* Alternate [https://raw.github.com/altoxml/schema/master/v2/alto-2-0.xsd](https://raw.github.com/altoxml/schema/master/v2/alto-2-0.xsd)
 * [Summary of changes] (https://github.com/altoxml/documentation/wiki/v2.0-Changes) 
 
 ***
