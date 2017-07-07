@@ -1,5 +1,6 @@
 List of institutions and projects using ALTO XML in digitisation.
-###Institutions 
+
+### Institutions 
 **[Library of Congress](http://www.loc.gov/), USA**  
 [Chronicling America](http://chroniclingamerica.loc.gov/) [[page example](http://chroniclingamerica.loc.gov/lccn/sn86069133/1910-10-31/ed-1/seq-1/)] , [[ALTO XML](http://chroniclingamerica.loc.gov/lccn/sn86069133/1910-10-31/ed-1/seq-1/ocr.xml)]  
 Usage: navigation, search & retrieval, highlighting of search terms in the image  
@@ -82,7 +83,7 @@ Usage: search & retrieval, highlighting of search terms in the image
 **[University of Texas at Austin, USA](http://www.lib.utexas.edu/)**  
 [Virtual Landscapes of Texas](http://www.lib.utexas.edu/books/landscapes/index.php) [[live example](http://www.lib.utexas.edu/books/landscapes/detail_viewer.php?work_id=278404)] 
 
-###Collaborative projects
+### Collaborative projects
 **[National Digital Newspaper Project, United States](http://www.loc.gov/ndnp)**  
 User interface: [Chronicling America](http://chroniclingamerica.loc.gov/)
 
