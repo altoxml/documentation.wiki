@@ -36,6 +36,8 @@ METS/ALTO viewer written in Java and Javascript from National Library of Luxembo
   OCR/Text format conversion tool, supports ALTO as input format to create TEI, Folia
 * https://github.com/altomator/ALTO-HTML   
   ALTO to HTML batch converter dealing with the ALTO tags feature (tags were introduced in ALTO v2). Based on XSLT and DOS scripts.
+* https://github.com/filak/hOCR-to-ALTO    
+  XSL stylesheets to convert from Tesseract hOCR output to ALTO 2.0/2.1 format
 
 
 ### Other tools
