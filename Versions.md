@@ -1,5 +1,5 @@
 
-#Latest official schema version:
+## Latest official schema version:
 
 Version 3.1 (January 2016)
 * Primary [http://www.loc.gov/standards/alto/v3/alto-3-1.xsd](http://www.loc.gov/standards/alto/v3/alto-3-1.xsd)
@@ -7,7 +7,7 @@ Version 3.1 (January 2016)
 * [Summary of changes](https://github.com/altoxml/documentation/wiki/v3.1-Changes)
 * [Leave a comment about v3.1 schema](https://github.com/altoxml/schema/issues/new) - Requires GitHub account
 
-#Previous official schema versions:
+## Previous official schema versions:
 
 Version 3.0 (August 2014)
 * Primary [http://www.loc.gov/standards/alto/v3/alto-3-0.xsd](http://www.loc.gov/standards/alto/v3/alto-3-0.xsd)
