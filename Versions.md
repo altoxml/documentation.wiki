@@ -1,14 +1,6 @@
 
 ## Latest official schema version:
-
-Version 3.1 (January 2016)
-* Primary [http://www.loc.gov/standards/alto/v3/alto-3-1.xsd](http://www.loc.gov/standards/alto/v3/alto-3-1.xsd)
-* Alternate [https://raw.githubusercontent.com/altoxml/schema/master/v3/alto-3-1.xsd](https://raw.githubusercontent.com/altoxml/schema/master/v3/alto-3-1.xsd)
-* [Summary of changes](https://github.com/altoxml/documentation/wiki/v3.1-Changes)
-
-## Upcoming schema version (DRAFT status):
-
-Version 4.0 (release planned for February 2018)
+Version 4.0 (April 2018)
 * Preview [https://raw.githubusercontent.com/altoxml/schema/master/v4/alto-4-0-draft.xsd](https://raw.githubusercontent.com/altoxml/schema/master/v4/alto-4-0-draft.xsd)
 * [Summary of changes](https://github.com/altoxml/documentation/wiki/v4.0-Changes)
 * [Leave a comment about v4.0 schema](https://github.com/altoxml/schema/issues/new) - Requires GitHub account
@@ -16,6 +8,12 @@ Version 4.0 (release planned for February 2018)
 
 
 ## Previous official schema versions:
+
+Version 3.1 (January 2016)
+* Primary [http://www.loc.gov/standards/alto/v3/alto-3-1.xsd](http://www.loc.gov/standards/alto/v3/alto-3-1.xsd)
+* Alternate [https://raw.githubusercontent.com/altoxml/schema/master/v3/alto-3-1.xsd](https://raw.githubusercontent.com/altoxml/schema/master/v3/alto-3-1.xsd)
+* [Summary of changes](https://github.com/altoxml/documentation/wiki/v3.1-Changes)
+
 
 Version 3.0 (August 2014)
 * Primary [http://www.loc.gov/standards/alto/v3/alto-3-0.xsd](http://www.loc.gov/standards/alto/v3/alto-3-0.xsd)
