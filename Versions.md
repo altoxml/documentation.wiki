@@ -1,7 +1,7 @@
 
 ## Latest official schema version:
 Version 4.0 (April 2018)
-* Preview [https://raw.githubusercontent.com/altoxml/schema/master/v4/alto-4-0-draft.xsd](https://raw.githubusercontent.com/altoxml/schema/master/v4/alto-4-0-draft.xsd)
+* Preview [https://raw.githubusercontent.com/altoxml/schema/master/v4/alto-4-0-.xsd](https://raw.githubusercontent.com/altoxml/schema/master/v4/alto-4-0.xsd)
 * [Summary of changes](https://github.com/altoxml/documentation/wiki/v4.0-Changes)
 * [Leave a comment about v4.0 schema](https://github.com/altoxml/schema/issues/new) - Requires GitHub account
 
