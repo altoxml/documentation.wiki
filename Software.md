@@ -4,13 +4,14 @@
 * [kraken](http://kraken.re/) is a turn-key OCR system forked from ocropus. It is intended to rectify a number of issues while preserving (mostly) functional equivalence.
 
 ### Tools presenting ALTO content
-* [OCLC CONTENTdm](http://www.contentdm.org/) makes everything in your digital collections available to everyone, everywhere. No matter the format — local history archives, newspapers, books, maps, slide libraries or audio/video — CONTENTdm can handle the storage, management and delivery of your collections to users across the Web. 
+* [OCLC CONTENTdm](https://www.oclc.org/en/contentdm.html) makes everything in your digital collections available to everyone, everywhere. No matter the format — local history archives, newspapers, books, maps, slide libraries or audio/video — CONTENTdm can handle the storage, management and delivery of your collections to users across the Web. 
 * [Veridian](http://veridiansoftware.com/) is presentation software that makes it easy to search, view, and interact with digital collections on the Internet. Veridian supports almost any type of content such as books, magazines, journals, newspapers, photographs, maps, and audio/video files and makes them easily accessible to anyone online.
+* [Islandora](https://islandora.ca/) is a popular open source digital repository system based on Fedora Commons, Drupal and a host of additional applications. Islandora is used for many different types of content, including newspapers.
 * [BNLViewer](https://sourceforge.net/projects/bnlviewer/)  
 METS/ALTO viewer written in Java and Javascript from National Library of Luxembourg
 * https://github.com/tokee/quack  
   An enhanced ALTO-viewer for Quality Assurance oriented display of a collections of scans, typically from books or newspapers.
-* http://dfg-viewer.de/en/regarding-the-project/    
+* http://dfg-viewer.de/en/the-project/    
   Browser web service for displaying digital representations from decentralized library repositories
 
 ### Tools working with ALTO
@@ -21,12 +22,12 @@ METS/ALTO viewer written in Java and Javascript from National Library of Luxembo
   Browser based post-correction tool for Alto XML files, version 2
 * https://github.com/cneud/alto-tools   
   Python script for various operations on ALTO files
-* https://github.com/EuropeanaNewspapers/europeananp-ner    
+* https://github.com/KBNLresearch/europeananp-ner    
   Named Entity Recognition based on Stanford Named Entity Recognizer with support for ALTO
 * https://github.com/impactcentre/ocrevalUAtion  
   Evaluation of OCR and a reference text (multiple formats supported, incl. ALTO)
 
-### Tools transforming ALTOs or into ALTO
+### Tools for transforming ALTO or other formats into ALTO
 * https://github.com/UB-Mannheim/ocr-transform  
   Convert between Tesseract hOCR and ALTO XML 2.0/2.1 using XSL stylesheets
 * https://github.com/ironymark/AbbyyToAlto  
@@ -39,7 +40,10 @@ METS/ALTO viewer written in Java and Javascript from National Library of Luxembo
   ALTO to HTML batch converter dealing with the ALTO tags feature (tags were introduced in ALTO v2). Based on XSLT and DOS scripts.
 * https://github.com/filak/hOCR-to-ALTO    
   XSL stylesheets to convert from Tesseract hOCR output to ALTO 2.0/2.1 format
-
+* https://github.com/glenrobson/iiif_stuff/tree/master/alto2annotations
+  This XSLT converts an ALTO xml document to an annotation list for use with a IIIF manifest.
+* https://github.com/OurDigitalWorld/tessglyph
+  Program that uses Tesseract API to produce ALTO XML with Glyph variants.
 
 ### Other tools
 * https://github.com/edsu/alto-words  
