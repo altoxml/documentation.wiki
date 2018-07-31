@@ -89,3 +89,6 @@ User interface: [Chronicling America](http://chroniclingamerica.loc.gov/)
 
 **[Europeana Newspapers Project, Europe](http://www.europeana-newspapers.eu/)**  
 User interface: [The European Library: Historic newspapers](http://www.theeuropeanlibrary.org/tel4/newspapers)
+
+**[DFG-Viewer, Germany](http://dfg-viewer.de/)**    
+[ALTO/SRU reference profile](http://dfg-viewer.de/fileadmin/groups/dfgviewer/SRU-ALTO-Anwendungsprofil_1.0.pdf) for the DFG-Viewer (only available in German)
