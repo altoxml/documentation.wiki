@@ -26,6 +26,8 @@ METS/ALTO viewer written in Java and Javascript from National Library of Luxembo
   Named Entity Recognition based on Stanford Named Entity Recognizer with support for ALTO
 * https://github.com/impactcentre/ocrevalUAtion  
   Evaluation of OCR and a reference text (multiple formats supported, incl. ALTO)
+* [Jochre Alto Editor](https://gitlab.com/jochre/jochre-alto-editor)
+  Browser based post-correction tool for Alto XML files, version 4, and editor for the construction of OCR training corpora.
 
 ### Tools for transforming ALTO or other formats into ALTO
 * https://github.com/UB-Mannheim/ocr-transform  
