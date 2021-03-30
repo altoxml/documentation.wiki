@@ -47,7 +47,7 @@ These elements are direct children of the <alto> root element. The sorting is ba
 * Contains AS SEQUENCE: Page.  
 * Contained by: alto.  
 
-###\<Description\> elements
+### \<Description\> elements
 
 These elements are contained by the <Description> element underneath <alto>. The sorting is based on the accepted sequence in which they may be used.
 
@@ -72,7 +72,7 @@ These elements are contained by the <Description> element underneath <alto>. The
 * Contains: preProcessingStep, ocrProcessingStep, postProcessingStep
 * Contained by: Description.
 
-###\<Styles\> elements
+### \<Styles\> elements
 
 These elements are contained by the <Styles> element underneath <alto>. The sorting is based on the accepted sequence in which they may be used.
 
@@ -90,7 +90,7 @@ These elements are contained by the <Styles> element underneath <alto>. The sort
 * Contains: EMPTY ELEMENT.
 * Contained by: Styles.
 
-###\<Layout\> elements  
+### \<Layout\> elements  
 These elements are contained by the <Layout> element underneath <alto>. The sorting is based on the accepted sequence in which they may be used.
 
 **Page**  
@@ -101,7 +101,7 @@ These elements are contained by the <Layout> element underneath <alto>. The sort
 * Contained by: Layout.
 
 
-###textMD attributes  
+### textMD attributes  
 These attributes may appear on given elements within ALTO. The sorting is alphabetical.
 
 **ID**  
