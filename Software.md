@@ -43,6 +43,8 @@ METS/ALTO viewer written in Java and Javascript from National Library of Luxembo
   XSL stylesheets to convert from Tesseract hOCR output to ALTO 2.0/2.1 format
 * https://github.com/glenrobson/iiif_stuff/tree/master/alto2annotations    
   This XSLT converts an ALTO xml document to an annotation list for use with a IIIF manifest.
+* https://github.com/kba/page-to-alto
+  Convert PAGE (v. 2019) to ALTO (v. 2.0 - 4.2)
 * https://github.com/OurDigitalWorld/tessglyph    
   Program that uses Tesseract API to produce ALTO XML with Glyph variants.
 
