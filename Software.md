@@ -1,6 +1,6 @@
 ### Tools creating ALTO
 * [ABBYY FineReader Engine](http://www.abbyy.com/ocr_sdk/) is an OCR SDK that gives developers, integrators and BPOs the tools they require to integrate optical text recognition technologies into their applications. 
-* [docWorks](http://content-conversion.com/?lang=en#docworks-2) is a software solution to digitize and convert library holdings and archives for easy access, searchability, and long-term preservation. docWorks generates as default METS/ALTO output, in addition it offers the transformation of the output into further formats like ePUB, PDF, plain-text, RTF or others.
+* [docWizz](https://content-conversion.com/software/docwizz/) is a software solution to digitize and convert library holdings and archives for easy access, searchability, and long-term preservation. docWorks generates as default METS/ALTO output, in addition it offers the transformation of the output into further formats like ePUB, PDF, plain-text, RTF or others.
 * [kraken](http://kraken.re/) is a turn-key OCR system forked from ocropus. It is intended to rectify a number of issues while preserving (mostly) functional equivalence.
 
 ### Tools presenting ALTO content
