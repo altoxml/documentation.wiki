@@ -15,6 +15,7 @@ METS/ALTO viewer written in Java and Javascript from National Library of Luxembo
   An enhanced ALTO-viewer for Quality Assurance oriented display of a collections of scans, typically from books or newspapers.
 * http://dfg-viewer.de/en/the-project/    
   Browser web service for displaying digital representations from decentralized library repositories
+* [dinglehopper](https://github.com/qurator-spk/dinglehopper) is a free OCR evaluation tool and reads ALTO, PAGE and text files.
 
 ### Tools working with ALTO
 * [Aletheia](http://www.primaresearch.org/tools/Aletheia) (an advanced document analysis system) as well as other commercial and/or open source [PRImA tools](http://www.primaresearch.org/tools) such as OCR text and layout performance evaluation, viewers, and converters support ALTO as input format.
