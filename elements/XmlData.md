@@ -1,0 +1,33 @@
+# XmlData
+
+*First defined in **ALTO 2.1**.*
+
+## Description
+
+The xml data wrapper element XmlData is used to contain XML encoded metadata. The content of an XmlData element can be in any namespace or in no namespace. As permitted by the XML Schema Standard, the processContents attribute value for the metadata in an XmlData is set to “lax”. Therefore, if the source schema and its location are identified by means of an XML schemaLocation attribute, then an XML processor will validate the elements for which it can find declarations. If a source schema is not identified, or cannot be found at the specified schemaLocation, then an XML validator will check for well-formedness, but otherwise skip over the elements appearing in the XmlData element.
+
+## Presence by version
+
+| Version | Present | Schema type | Notes |
+|---|---|---|---|
+| [1.4](../versions/alto-1-4.md) | - |  | |
+| [2.0](../versions/alto-2-0.md) | - |  | |
+| [2.1](../versions/alto-2-1.md) | yes |  | |
+| [3.0](../versions/alto-3-0.md) | yes |  | |
+| [3.1](../versions/alto-3-1.md) | yes |  | |
+| [4.0](../versions/alto-4-0.md) | yes |  | |
+| [4.1](../versions/alto-4-1.md) | yes |  | |
+| [4.2](../versions/alto-4-2.md) | yes |  | |
+| [4.3](../versions/alto-4-3.md) | yes |  | |
+| [4.4](../versions/alto-4-4.md) | yes |  | |
+
+## Used in versions
+
+[2.1](../versions/alto-2-1.md), [3.0](../versions/alto-3-0.md), [3.1](../versions/alto-3-1.md), [4.0](../versions/alto-4-0.md), [4.1](../versions/alto-4-1.md), [4.2](../versions/alto-4-2.md), [4.3](../versions/alto-4-3.md), [4.4](../versions/alto-4-4.md)
+
+## Sample
+
+> **[Sample placeholder]** A worked sample (image + ALTO XML snippet) illustrating `<XmlData>` will be added here once the sample format is agreed by the board. See [samples/README.md](../samples/README.md).
+
+---
+[Back to element index](README.md) | [Changes history](../changes/README.md) | [Versions index](../versions/README.md)
