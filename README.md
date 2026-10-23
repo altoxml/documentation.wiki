@@ -4,9 +4,9 @@ This is the reference documentation for the **ALTO (Analyzed Layout and Text Obj
 covering every published version from **1.4 through 4.4**.
 
 It is intended to become the canonical, single-source-of-truth replacement for the current
-[`altoxml/documentation wiki'](https://github.com/altoxml/documentation/wiki), as agreed in principle
+['altoxml/documentation/wiki'](https://github.com/altoxml/documentation/wiki), as agreed in principle
 by the ALTO Editorial Board (see the 2026-08-31 board meeting minutes, agenda items 6 & 7, and the
-companion [`Work Plan'](https://github.com/altoxml/schema/issues/91) in the parent folder).
+companion ['Work Plan'](https://github.com/altoxml/schema/issues/91) in the parent folder).
 
 > **Status: first draft, for board review.** This set was generated directly from the schema files (element/attribute names, cardinalities, types and the
 > annotation text the schema authors wrote themselves), cross-checked against the schemas' own
