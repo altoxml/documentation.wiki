@@ -6,6 +6,7 @@
 | Approximate release date | 2007-08-27 |
 | XML namespace | (none - no XML namespace is declared in this version) |
 | Canonical schema URL | [https://www.loc.gov/standards/alto/v1/alto-1-4.xsd](https://www.loc.gov/standards/alto/v1/alto-1-4.xsd) |
+| Previous version | [1.3](alto-1-3.md) - see [changes 1.3 -> 1.4](../changes/1-3-to-1-4.md) |
 | Next version | [2.0](alto-2-0.md) - see [changes 1.4 -> 2.0](../changes/1-4-to-2-0.md) |
 
 ## Summary
@@ -14,25 +15,12 @@ Last version maintained before stewardship of ALTO moved to the Library of Congr
 
 ## What changed to get here
 
-- add "Description" element
-- change "InnerMargin/OuterMargin" to "LeftMargin/RightMargin"; add POSITION attribute to PAGE
-- add PROCESSING attribute to PAGE
-- internal changes to validate with the Xerces parser
-- define font styles by enumeration
-- change WC (word confidence) attribute to xsd:float in the range 0 to 1
-- add ALTERNATIVE as a child of STRING
-- add language attribute to Textblock and STRING
-- fix problem with multiple use of blockgroup; add measurement enumeration 'inch1200'
-- FILEID attribute of ComposedBlock changed from xsd:IDREF to xsd:string
-- ZORDER attribute of BlockType renamed to IDNEXT
-- ACCURACY attribute added to PAGE (OCR accuracy)
-- CS attribute added to TEXTLINE (manual correction status)
-- adapt xlink namespace/schema location to avoid conflicts with METS (version 1.3)
 - add QUALITY_DETAIL attribute to PAGE
 - add "Cover" value to the POSITION attribute of PAGE
 - specify interpretation of confidence values (CC, WC, PC, ACCURACY)
+- QUALITY value `As in Original` replaced by the spelling `As in original`
 
-This is the earliest version covered by this documentation set; see the full [version change history](../changes/README.md) for later transitions.
+Full structured diff from the previous version: [changes/1-3-to-1-4.md](../changes/1-3-to-1-4.md).
 
 ## Document structure
 
@@ -168,6 +156,6 @@ _(Each element is expanded only at its first occurrence in the tree; repeated ap
 > **[Sample placeholder]** End-to-end sample ALTO 1.4 documents will be added here/linked once the board agrees the sample format (see [samples/README.md](../samples/README.md)).
 
 ---
-All versions: [1.4](alto-1-4.md) | [2.0](alto-2-0.md) | [2.1](alto-2-1.md) | [3.0](alto-3-0.md) | [3.1](alto-3-1.md) | [4.0](alto-4-0.md) | [4.1](alto-4-1.md) | [4.2](alto-4-2.md) | [4.3](alto-4-3.md) | [4.4](alto-4-4.md)
+All versions: [1.0](alto-1-0.md) | [1.1](alto-1-1.md) | [1.2](alto-1-2.md) | [1.3](alto-1-3.md) | [1.4](alto-1-4.md) | [2.0](alto-2-0.md) | [2.1](alto-2-1.md) | [3.0](alto-3-0.md) | [3.1](alto-3-1.md) | [4.0](alto-4-0.md) | [4.1](alto-4-1.md) | [4.2](alto-4-2.md) | [4.3](alto-4-3.md) | [4.4](alto-4-4.md)
 
 [Back to documentation home](../README.md) | [Element reference](../elements/README.md) | [Change history](../changes/README.md)

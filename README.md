@@ -1,7 +1,7 @@
 # ALTO Schema Documentation
 
 This is the reference documentation for the **ALTO (Analyzed Layout and Text Object)** XML schema,
-covering every published version from **1.4 through 4.4**.
+covering every published version from **1.0 through 4.4**.
 
 It is intended to become the canonical, single-source-of-truth replacement for the current
 ['altoxml/documentation/wiki'](https://github.com/altoxml/documentation/wiki), as agreed in principle
@@ -19,9 +19,9 @@ companion ['Work Plan'](https://github.com/altoxml/schema/issues/91) in the pare
 
 | Folder | Contents |
 |---|---|
-| [`versions/`](versions/README.md) | One page per schema version (1.4, 2.0, 2.1, 3.0, 3.1, 4.0, 4.1, 4.2, 4.3, 4.4): metadata, namespace, what changed to reach it, full document structure tree, and the list of elements it defines. |
+| [`versions/`](versions/README.md) | One page per schema version (1.0, 1.1, 1.2, 1.3, 1.4, 2.0, 2.1, 3.0, 3.1, 4.0, 4.1, 4.2, 4.3, 4.4): metadata, namespace, what changed to reach it, full document structure tree, and the list of elements it defines. |
 | [`elements/`](elements/README.md) | One page per distinct element, documented **once** regardless of how many versions it appears in, with per-version presence/attribute/child tables and call-outs where behavior differs across versions. Per-version pages link here instead of duplicating definitions. |
-| [`changes/`](changes/README.md) | One page per version-to-version transition (e.g. `1.4 -> 2.0`, `4.3 -> 4.4`), each combining the schema's own narrative change notes with an automatically computed structural diff (elements/attributes added, removed, or changed), plus a placeholder for migration guidance. |
+| [`changes/`](changes/README.md) | One page per version-to-version transition (e.g. `1.3 -> 1.4`, `4.3 -> 4.4`), each combining the schema's own narrative change notes with an automatically computed structural diff (elements/attributes added, removed, or changed), plus a placeholder for migration guidance. |
 | [`samples/`](samples/README.md) | Placeholder for worked samples (image + ALTO XML). Format (synthetic vs. real images, static vs. interactive viewer) is still an open board decision; every other page links here where a sample will eventually go. |
 
 ## Quick links
@@ -30,14 +30,14 @@ companion ['Work Plan'](https://github.com/altoxml/schema/issues/91) in the pare
 - [Full version list](versions/README.md)
 - [Element & attribute reference (A-Z)](elements/README.md)
 - [Version change history](changes/README.md)
-- Source schemas: local copied source schema files (from 1.4 to 4.4)
+- Source schemas: official schema files published at <https://www.loc.gov/standards/alto/> (from 1.0 to 4.4)
 - Official site: <https://www.loc.gov/standards/alto/>
 - Official GitHub org: <https://github.com/altoxml>
 - Board meeting minutes: <https://github.com/altoxml/board/tree/gh-pages/minutes>
 
 ## Sources used
 
-1. The ten local schema files in (`alto-1-4.xsd` ... `alto-4-4.xsd`) — the authoritative
+1. The fourteen official schema files published by the Library of Congress (`alto-1-0.xsd` ... `alto-4-4.xsd`) — the authoritative
    structure, types, cardinalities and inline documentation for every version.
 2. Each schema file's own embedded change-history comments, which record, in the authors' own words,
    what changed at every version bump from 1.0 through 4.4.

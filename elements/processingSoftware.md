@@ -1,6 +1,6 @@
 # processingSoftware
 
-*First defined in **ALTO 1.4**.*
+*First defined in **ALTO 1.1**.*
 
 ## Description
 
@@ -8,13 +8,17 @@ Information about a software application. Where applicable, the preferred method
 
 > **Note - description evolved across versions.** The annotation text in the schema itself changed over time:
 >
-> - **1.4**: Information about a software application. Where applicable, the preferred method for determining this information is by selecting Help --> About.
+> - **1.1**: Information about a software application. Where applicable, the preferred method for determining this information is by selecting Help --> About.
 > - **4.0**: Information about a software application. Where applicable, the preferred method for determining this information is by selecting Help -- About.
 
 ## Presence by version
 
 | Version | Present | Schema type | Notes |
 |---|---|---|---|
+| [1.0](../versions/alto-1-0.md) | - |  | |
+| [1.1](../versions/alto-1-1.md) | yes | `processingSoftwareType` | |
+| [1.2](../versions/alto-1-2.md) | yes | `processingSoftwareType` | |
+| [1.3](../versions/alto-1-3.md) | yes | `processingSoftwareType` | |
 | [1.4](../versions/alto-1-4.md) | yes | `processingSoftwareType` | |
 | [2.0](../versions/alto-2-0.md) | yes | `processingSoftwareType` | |
 | [2.1](../versions/alto-2-1.md) | yes | `processingSoftwareType` | |
@@ -30,14 +34,14 @@ Information about a software application. Where applicable, the preferred method
 
 | Element | Cardinality | Versions | Notes |
 |---|---|---|---|
-| [softwareCreator](softwareCreator.md) | 0..1 | 1.4+ |  |
-| [softwareName](softwareName.md) | 0..1 | 1.4+ |  |
-| [softwareVersion](softwareVersion.md) | 0..1 | 1.4+ |  |
-| [applicationDescription](applicationDescription.md) | 0..1 | 1.4+ |  |
+| [softwareCreator](softwareCreator.md) | 0..1 | 1.1+ |  |
+| [softwareName](softwareName.md) | 0..1 | 1.1+ |  |
+| [softwareVersion](softwareVersion.md) | 0..1 | 1.1+ |  |
+| [applicationDescription](applicationDescription.md) | 0..1 | 1.1+ |  |
 
 ## Used in versions
 
-[1.4](../versions/alto-1-4.md), [2.0](../versions/alto-2-0.md), [2.1](../versions/alto-2-1.md), [3.0](../versions/alto-3-0.md), [3.1](../versions/alto-3-1.md), [4.0](../versions/alto-4-0.md), [4.1](../versions/alto-4-1.md), [4.2](../versions/alto-4-2.md), [4.3](../versions/alto-4-3.md), [4.4](../versions/alto-4-4.md)
+[1.1](../versions/alto-1-1.md), [1.2](../versions/alto-1-2.md), [1.3](../versions/alto-1-3.md), [1.4](../versions/alto-1-4.md), [2.0](../versions/alto-2-0.md), [2.1](../versions/alto-2-1.md), [3.0](../versions/alto-3-0.md), [3.1](../versions/alto-3-1.md), [4.0](../versions/alto-4-0.md), [4.1](../versions/alto-4-1.md), [4.2](../versions/alto-4-2.md), [4.3](../versions/alto-4-3.md), [4.4](../versions/alto-4-4.md)
 
 ## Sample
 

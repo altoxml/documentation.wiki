@@ -4,6 +4,10 @@ One page per published ALTO schema version. Each page gives the version's metada
 
 | Version | Status | Release | Namespace |
 |---|---|---|---|
+| [1.0](alto-1-0.md) | Superseded | 2004-12-10 | (none) |
+| [1.1](alto-1-1.md) | Superseded | 2004-12-14 | (none) |
+| [1.2](alto-1-2.md) | Superseded | 2006-02-24 | (none) |
+| [1.3](alto-1-3.md) | Superseded | 2007-06-20 | (none) |
 | [1.4](alto-1-4.md) | Superseded | 2007-08-27 | (none) |
 | [2.0](alto-2-0.md) | Superseded | 2010-01-11 | ns-v2 |
 | [2.1](alto-2-1.md) | Superseded | 2014-02-20 | ns-v2 |

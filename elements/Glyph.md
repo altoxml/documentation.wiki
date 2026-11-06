@@ -10,6 +10,10 @@ Modern OCR software stores information on glyph level. A glyph is essentially a 
 
 | Version | Present | Schema type | Notes |
 |---|---|---|---|
+| [1.0](../versions/alto-1-0.md) | - |  | |
+| [1.1](../versions/alto-1-1.md) | - |  | |
+| [1.2](../versions/alto-1-2.md) | - |  | |
+| [1.3](../versions/alto-1-3.md) | - |  | |
 | [1.4](../versions/alto-1-4.md) | - |  | |
 | [2.0](../versions/alto-2-0.md) | - |  | |
 | [2.1](../versions/alto-2-1.md) | - |  | |

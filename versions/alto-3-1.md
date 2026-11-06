@@ -182,6 +182,6 @@ _(Each element is expanded only at its first occurrence in the tree; repeated ap
 > **[Sample placeholder]** End-to-end sample ALTO 3.1 documents will be added here/linked once the board agrees the sample format (see [samples/README.md](../samples/README.md)).
 
 ---
-All versions: [1.4](alto-1-4.md) | [2.0](alto-2-0.md) | [2.1](alto-2-1.md) | [3.0](alto-3-0.md) | [3.1](alto-3-1.md) | [4.0](alto-4-0.md) | [4.1](alto-4-1.md) | [4.2](alto-4-2.md) | [4.3](alto-4-3.md) | [4.4](alto-4-4.md)
+All versions: [1.0](alto-1-0.md) | [1.1](alto-1-1.md) | [1.2](alto-1-2.md) | [1.3](alto-1-3.md) | [1.4](alto-1-4.md) | [2.0](alto-2-0.md) | [2.1](alto-2-1.md) | [3.0](alto-3-0.md) | [3.1](alto-3-1.md) | [4.0](alto-4-0.md) | [4.1](alto-4-1.md) | [4.2](alto-4-2.md) | [4.3](alto-4-3.md) | [4.4](alto-4-4.md)
 
 [Back to documentation home](../README.md) | [Element reference](../elements/README.md) | [Change history](../changes/README.md)

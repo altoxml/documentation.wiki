@@ -4,12 +4,18 @@
 
 ## Description
 
-No description is provided in the schema annotations for this element.
+A tag describing the role of a person involved in the creation of the content, such as author, illustrator, publisher or author of an introduction, for example on a title page or in a foreword. The roles can be taken from an open vocabulary or from a controlled one such as the [MARC Code List for Relators](https://id.loc.gov/vocabulary/relators.html); `LABEL` holds the role (e.g. `Author`, or the relator code `ill`), `DESCRIPTION` a description of the role or of the tagged content, and [XmlData](XmlData.md) can name the vocabulary used.
+
+Tags were introduced in ALTO 2.1. A tag is declared once in the [Tags](Tags.md) container and is referenced by its `ID` from the `TAGREFS` attribute of content elements (typically `ComposedBlock`, `TextBlock`, `TextLine` or `String`). The reference should be set on the highest applicable level (e.g. on the `TextBlock` rather than on each of its lines or strings); content continuing over several pages is tagged by letting all of its blocks reference the same tag `ID`. A name tagged with a `RoleTag` can additionally be identified as a person with a [NamedEntityTag](NamedEntityTag.md).
 
 ## Presence by version
 
 | Version | Present | Schema type | Notes |
 |---|---|---|---|
+| [1.0](../versions/alto-1-0.md) | - |  | |
+| [1.1](../versions/alto-1-1.md) | - |  | |
+| [1.2](../versions/alto-1-2.md) | - |  | |
+| [1.3](../versions/alto-1-3.md) | - |  | |
 | [1.4](../versions/alto-1-4.md) | - |  | |
 | [2.0](../versions/alto-2-0.md) | - |  | |
 | [2.1](../versions/alto-2-1.md) | yes | `TagType` | |

@@ -5,6 +5,10 @@ Structural diffs (added/removed/changed elements and attributes) are computed fr
 
 | Transition | Date | Summary |
 |---|---|---|
+| [1.0 -> 1.1](1-0-to-1-1.md) | 2004-12-14 | First version prepared for the Library of Congress: adds the Description/OCRProcessing metadata section, replaces InnerMargin/OuterMargin by LeftMargin/RightMargin, renames ZORDER to IDNEXT and introduces typed, enumerated attribute values. |
+| [1.1 -> 1.2](1-1-to-1-2.md) | 2006-02-24 | Adds OCR quality information at page level (ACCURACY, PC), extends the QUALITY values and adds a correction status (CS) on TextLine. |
+| [1.2 -> 1.3](1-2-to-1-3.md) | 2007-06-20 | Technical release: adapts the XLink namespace to `http://www.w3.org/1999/xlink` to avoid conflicts with METS. No content model changes. |
+| [1.3 -> 1.4](1-3-to-1-4.md) | 2007-08-27 | Adds QUALITY_DETAIL and the `Cover` page position, and specifies how confidence values (CC, WC, PC, ACCURACY) are interpreted. |
 | [1.4 -> 2.0](1-4-to-2-0.md) | 2010-01-11 | First version maintained by the Library of Congress. Moves ALTO to an LC-based namespace and rolls back an unapproved 2.0-alpha draft to the 1.4 content model. |
 | [2.0 -> 2.1](2-0-to-2-1.md) | 2014-02-20 | Backward-compatible refinement of 2.0: tightens numeric attribute types, introduces the Tags mechanism, and adds language/correction attributes at more levels. |
 | [2.1 -> 3.0](2-1-to-3-0.md) | 2014-08-01 | First major (breaking) version bump under the new versioning policy: anonymous types were converted to named, reusable complex/simple types, and the namespace changed to ns-v3. |

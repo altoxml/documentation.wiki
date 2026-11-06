@@ -4,12 +4,16 @@
 
 ## Description
 
-No description is provided in the schema annotations for this element.
+Describes one processing step applied to create or modify the content of the ALTO file (date, agency, description, settings and software used). It was introduced in ALTO 4.0 as the generic replacement of the deprecated [OCRProcessing](OCRProcessing.md) element and its fixed pre-, OCR and post-processing steps; the element may be repeated, one per step. The required `ID` allows a step to be referenced, for example from the `PROCESSING` attribute of [Page](Page.md). Since ALTO 4.1 the kind of step can be classified with [processingCategory](processingCategory.md) (`contentGeneration`, `contentModification`, `preOperation`, `postOperation`, `other`).
 
 ## Presence by version
 
 | Version | Present | Schema type | Notes |
 |---|---|---|---|
+| [1.0](../versions/alto-1-0.md) | - |  | |
+| [1.1](../versions/alto-1-1.md) | - |  | |
+| [1.2](../versions/alto-1-2.md) | - |  | |
+| [1.3](../versions/alto-1-3.md) | - |  | |
 | [1.4](../versions/alto-1-4.md) | - |  | |
 | [2.0](../versions/alto-2-0.md) | - |  | |
 | [2.1](../versions/alto-2-1.md) | - |  | |

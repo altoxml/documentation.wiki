@@ -4,12 +4,18 @@
 
 ## Description
 
-No description is provided in the schema annotations for this element.
+A tag marking structural or functional elements of a document that are useful for full-text retrieval, navigation or quality assurance, for example covers, title pages, front- and back-matter parts (foreword, appendix, glossary, bibliography, index), tables of contents, running titles, parts, chapters and headings, footnotes and references to them, marginalia, figure and table captions, page numbers, lists, and newspaper elements such as masthead, issue date, section headings, article titles, datelines and article authors. Such labels allow, for instance, a full-text search to be restricted to, or to exclude, running titles. `LABEL` holds the structural tag (e.g. `Chapter`, `RunningTitle`, `PageNumber`), `TYPE` an optional category such as `Structural`, `Functional` or `Reference`, and `DESCRIPTION` a description of the content or the content itself (e.g. the chapter or page number).
+
+Tags were introduced in ALTO 2.1. A tag is declared once in the [Tags](Tags.md) container and is referenced by its `ID` from the `TAGREFS` attribute of content elements (typically `ComposedBlock`, `TextBlock`, `TextLine` or `String`). The reference should be set on the highest applicable level (e.g. on the `TextBlock` rather than on each of its lines or strings); content continuing over several pages is tagged by letting all of its blocks reference the same tag `ID`. The intellectual structure of a document is normally recorded in a container format such as METS (METS/ALTO being the recommended approach); structural tagging in ALTO is mainly useful when no METS container is used or when only simple structural information is needed, keeping content and structure in a single file.
 
 ## Presence by version
 
 | Version | Present | Schema type | Notes |
 |---|---|---|---|
+| [1.0](../versions/alto-1-0.md) | - |  | |
+| [1.1](../versions/alto-1-1.md) | - |  | |
+| [1.2](../versions/alto-1-2.md) | - |  | |
+| [1.3](../versions/alto-1-3.md) | - |  | |
 | [1.4](../versions/alto-1-4.md) | - |  | |
 | [2.0](../versions/alto-2-0.md) | - |  | |
 | [2.1](../versions/alto-2-1.md) | yes | `TagType` | |

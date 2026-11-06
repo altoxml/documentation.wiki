@@ -4,12 +4,18 @@
 
 ## Description
 
-No description is provided in the schema annotations for this element.
+A tag recording the result of named-entity recognition (NER), i.e. a textual element classified into a predefined category such as person, organisation, location, time expression or quantity. Storing named entities directly in ALTO keeps content and entities in the same file, with no separate format or links to block coordinates. `LABEL` holds the entity category (e.g. `Person`, `Organization`, `Location`), `TYPE` an optional supertype, `DESCRIPTION` the textual content of the entity (e.g. `Lexington`), `URI` a link to an authority (e.g. an authority file or gazetteer such as GeoNames), and [XmlData](XmlData.md) further metadata such as a confidence value, name variants or an embedded authority record (e.g. MADS).
+
+Tags were introduced in ALTO 2.1. A tag is declared once in the [Tags](Tags.md) container and is referenced by its `ID` from the `TAGREFS` attribute of content elements (typically `ComposedBlock`, `TextBlock`, `TextLine` or `String`). The reference should be set on the highest applicable level (e.g. on the `TextBlock` rather than on each of its lines or strings); content continuing over several pages is tagged by letting all of its blocks reference the same tag `ID`. Several authorities can be assigned to the same entity by declaring one tag per authority and referencing all of them; nested entities (e.g. a location inside an organisation name) are expressed by listing several tag IDs in `TAGREFS`. The boundary between two adjacent occurrences of the same entity cannot be expressed.
 
 ## Presence by version
 
 | Version | Present | Schema type | Notes |
 |---|---|---|---|
+| [1.0](../versions/alto-1-0.md) | - |  | |
+| [1.1](../versions/alto-1-1.md) | - |  | |
+| [1.2](../versions/alto-1-2.md) | - |  | |
+| [1.3](../versions/alto-1-3.md) | - |  | |
 | [1.4](../versions/alto-1-4.md) | - |  | |
 | [2.0](../versions/alto-2-0.md) | - |  | |
 | [2.1](../versions/alto-2-1.md) | yes | `TagType` | |
